@@ -32,10 +32,6 @@ Here are a few technologies I've been working with recently:
 
 ### 📎 Template
 
-Begin python project with my pre-configured template.
-
-[![Template](https://kasroudra-stats-card.onrender.com/repo?user=AlexTraveylan&repo=copier-template-python&layout=compact&theme=tokyonight)](https://github.com/AlexTraveylan/copier-template-python)
-
 Lightweight config template to quickly set up a new repository.
 
 [![Template](https://kasroudra-stats-card.onrender.com/repo?user=AlexTraveylan&repo=copier_basic_config&layout=compact&theme=tokyonight)](https://github.com/AlexTraveylan/copier_basic_config)
